@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A gift?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="hearts"></div>
+    <div class="container" id="container">
+        <img src="gift_cropped.png" class="gift" id="giftImg" onclick="openGift()">
+        <div class="click-text">click the gift</div>
+        <div class="gift-message">
+            <div class="scene1"><img class="gif1" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2Zyb3Z5YWllMXZvOW5udWw4MXJiZnR5ajllMmt1cTNsbWduNDZmaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hZe3vds14VDWXjM15l/giphy.gif"><div class="caption">hey babygirl</div></div>
+            <div class="scene2"><img class="gif2" src="https://media.giphy.com/media/NYHbh1dasntYTPZhWy/giphy.gif?cid=790b7611f536391e129f180fc8e3d9765f9bb9b0088cfe7c&ep=v1_user_favorites&rid=giphy.gif&ct=s"><div class="caption2">US WHEN?</div></div>
+            <div class="scene3"><div class="caption3">JUST KIDDING...</div></div>
+            <div class="scene4">
+                <img class="gif4" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExajhuank4c3o2M3d4eDFtaWprbmw0ZWpjNnhhZ242cnlvc3NmMDFteiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/9wL7S9wuO4sCgpYfnR/giphy.gif">
+                <div class="buttons">
+                    <button class="yes-btn">YES</button>
+                    <button class="no-btn">NO</button>
+                </div>
+            </div>
+            <div class="scene5"><div class="caption-sorry">SORRY?</div><div class="buttons"><button class="try-again-btn" onclick="backToChoice()">TRY AGAIN</button></div></div>
+            
+            <div class="scene6">
+                <div class="caption-choice">
+                    Should I show you something sweet now or give you a kiss later? <br>
+                    <span>Make a choice</span>
+                </div>
+                <div class="buttons">
+                    <button class="kiss-btn">A KISS!</button>
+                    <button class="something-btn">SOMETHING?</button>
+                </div>
+            </div>
+
+            <div class="scene-kiss" id="sceneKiss">
+    <img src="https://media.giphy.com/media/Wvyh7xrtzTBD9dpEdT/giphy.gif?cid=790b761170fe4ebbfbe26809bf8c650916a9f83c06fa54b3&ep=v1_user_favorites&rid=giphy.gif&ct=s" class="full-screen-gif">
+    <button class="back-btn" onclick="fromKissToChoice()">Back</button>
+</div>
+
+            <div class="scene7" id="scene7">
+                <div class="vinyl-wrapper">
+                    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExczJtMjRiNWJjZTJoOG13dDl6MWlrZXRpemQzbHV0ZWtwY2Q3emc5bCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/bWViKW8yf8Y5ZiNjI8/giphy.gif" class="vinyl-img" id="vinylImg">
+                </div>
+                <div class="caption-music">Apocalypse</div>
+                <div class="player-container" id="playerControls">
+                    <button class="play-pause-btn" id="playBtn">⏸</button>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                </div>
+                <div class="long-letter">
+                    <p>I honestly didn't know what I was going to write or what I was doing when I started this site. But you wanted a gift, so I had to finish it, I’d do anything to keep my girl happy</p>
+                    <p>Is this the third or fourth song I’ve dedicated to you? Speaking of which, when am I getting a song from you? I’m dying to know your taste. I promise you, I’ll listen to it every single day, first thing in the morning and the last thing before I drift off to sleep.</p>
+                    <p>I’m so sleepy right now I can barely think. I honestly feel like I’m drunk.</p>
+                    <p>But you know what I’m feeling right now? It’s just how much I love you. I truly, deeply in love with you. I love you to the point where I find myself smiling without even realizing it, and my heart races the very second you cross my mind. I love you to the point where I just want you here... right now.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <audio id="bgMusic" src="https://www.dropbox.com/scl/fi/x2x3hotg3a1q7wf816j6d/Apocalypse-Cigarettes-After-Sex-MP3_160K.mp3?rlkey=5d1szxdv03yfjuo5im0bx7zxs&st=wv04f2h0&raw=1"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
